@@ -1,4 +1,4 @@
-# MCS26_CVnPAI_SensorFusion
+# MCS26 Computer Vision and Perceptive AI - Sensor Fusion
 
 ## Introduction
 
