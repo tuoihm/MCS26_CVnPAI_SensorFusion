@@ -1,7 +1,7 @@
 # MCS26_CVnPAI_SensorFusion
 
-Project site for exploring computer vision, AI, and sensor fusion:
+Minimal project site for exploring computer vision, AI, and sensor fusion:
 https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/
 
-The site is deployed to GitHub Pages from `main` using the workflow in
-`.github/workflows/pages.yml`.
+After enabling GitHub Pages with **GitHub Actions** as the source, the workflow in
+`.github/workflows/pages.yml` deploys updates from `main`.
