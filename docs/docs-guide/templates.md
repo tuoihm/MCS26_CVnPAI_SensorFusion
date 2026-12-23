@@ -4,18 +4,18 @@ Use these starter templates whenever adding a new `.md` file in `docs/literature
 
 ---
 
-## Template 1 — Paper Close Reading (G2)
+## Template 1 — Paper Analysis
 
 Save as `docs/literature/close-reading-<paper-slug>.md`:
 
 ```markdown
-# Close Reading — <Paper Short Name> (<Venue Year>)
+# Paper Analysis — <Paper Short Name> (<Venue Year>)
 
-!!! info "Paper Metadata & Ownership"
+!!! info "Paper Metadata"
     - **Title:** *<Full Paper Title>*
     - **Authors:** <Author List>
     - **Venue & Year:** <Venue Year> · [arXiv:<id>](https://arxiv.org/abs/<id>) · [Code](<repo-url>)
-    - **Owner:** <Full Name> (`<Student ID>`) · **Status:** 🟡 In Progress
+    - **Status:** 🟡 In Progress
 
 ---
 
@@ -46,7 +46,7 @@ Save as `docs/literature/close-reading-<paper-slug>.md`:
 
 ---
 
-## Template 2 — Experiment Run Log (G4–G5)
+## Template 2 — Experiment Run Log
 
 Save as `docs/experiments/run-<experiment-slug>.md`:
 
@@ -54,7 +54,6 @@ Save as `docs/experiments/run-<experiment-slug>.md`:
 # Experiment Log — <Experiment Name>
 
 !!! info "Run Metadata"
-    - **Date:** <YYYY-MM-DD> · **Owner:** <Name>
     - **Hardware:** <GPU Model, VRAM, CPU> · **Environment:** `<conda-env>`
     - **Config:** `configs/<path>.yaml` · **Seed:** `<seed>` · **TTA:** Disabled
 
@@ -68,8 +67,8 @@ python scripts/<run_script>.py --config configs/<path>.yaml
 
 | Setting | mAP | NDS | mATE | mAOE | mRR (%) | FPS (B=1) | Peak VRAM (GB) |
 |---|---|---|---|---|---|---|---|
-| Clean | | | | | 100.0 | | |
-| Perturbed | | | | | | | |
+| Clean | — | — | — | — | 100.0 | — | — |
+| Perturbed | — | — | — | — | — | — | — |
 
 ## Qualitative Notes & Failure Cases
 

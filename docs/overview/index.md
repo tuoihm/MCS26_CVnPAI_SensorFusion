@@ -1,31 +1,31 @@
 # Project Overview
 
-This section contains the foundational Milestone G1 documents governing our group research project: the approved research topic proposal, team roster & four-way task split, and the G1–G6 execution plan & deliverable tracker.
+Foundational public information about this multi-modal 3D perception research project: research scope, contributors, technical roadmap, and reproducibility plan.
 
 <div class="grid cards" markdown>
 
--   :material-lightbulb-on-outline:{ .lg .middle } **G1 — Topic Proposal**
+-   :material-lightbulb-on-outline:{ .lg .middle } **Research Proposal**
 
     ---
 
-    Problem statement, autonomous driving significance, candidate topic comparison, 5 verified core papers, datasets, benchmarks, and AI Disclosure.
+    Problem formulation, autonomous driving significance, candidate research directions, 5 core verified papers, datasets, and hypotheses.
 
-    [:octicons-arrow-right-24: Open Topic Proposal](proposal.md)
+    [:octicons-arrow-right-24: Open Research Proposal](proposal.md)
 
--   :material-account-multiple-outline:{ .lg .middle } **Team Information & Task Division**
-
-    ---
-
-    4 VGU Master Computer Science members, primary work tracks, milestone ownership matrix, Git workflow, and contribution log.
-
-    [:octicons-arrow-right-24: Open Team Information](team.md)
-
--   :material-calendar-check-outline:{ .lg .middle } **Proposal Plan & Tracking**
+-   :material-account-multiple-outline:{ .lg .middle } **Contributors & Roles**
 
     ---
 
-    G1–G6 master schedule with colored status indicators, 4 artefacts tracking, repository rollout, compute strategy, risk matrix, and feedback log.
+    Public project contributors, research tracks, engineering collaboration workflow, and contribution summary.
 
-    [:octicons-arrow-right-24: Open Plan Tracking](plan.md)
+    [:octicons-arrow-right-24: Open Contributors](team.md)
+
+-   :material-map-marker-path:{ .lg .middle } **Project Roadmap**
+
+    ---
+
+    Research phases, repository architecture, technical stack, reproducibility checklist, and engineering risk mitigation.
+
+    [:octicons-arrow-right-24: Open Roadmap](plan.md)
 
 </div>

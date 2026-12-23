@@ -1,17 +1,17 @@
 # Documentation Authoring Guide
 
-Inspired by **Project Mu**, this repository keeps documentation **100% Markdown-first** inside `docs/` — with zero HTML, CSS, or JavaScript files to maintain. Any team member can add or update pages simply by writing standard `.md` files.
+Inspired by **Project Mu**, this repository keeps documentation **100% Markdown-first** inside `docs/` — with zero HTML, CSS, or JavaScript files to maintain. Any contributor can add or update pages simply by writing standard `.md` files.
 
 ---
 
 ## 1. How to Add or Edit a Page (3 Steps)
 
 1. **Choose the right folder under `docs/`:**
-   - `docs/overview/` — Proposal, team roster, plan tracking
-   - `docs/results/` — Canonical 10-section Results Report (`index.md`)
-   - `docs/literature/` — G2 paper surveys & close readings
-   - `docs/experiments/` — G3–G5 experimental design, datasets, run logs & failure cases
-   - `docs/docs-guide/` — Team authoring docs & syntax examples
+   - `docs/overview/` — Research proposal, contributors, technical roadmap
+   - `docs/results/` — Canonical Technical Report (`index.md`)
+   - `docs/literature/` — Paper survey matrix & deep paper analyses
+   - `docs/experiments/` — Experimental protocol, datasets, run logs & failure cases
+   - `docs/docs-guide/` — Authoring guide, syntax examples & templates
 2. **Create or edit a `.md` file:**
    - Thanks to **`mkdocs-awesome-nav`** (`append_unmatched: true` set in `docs/.nav.yml`), **any new `.md` file automatically appears in the sidebar** — no edits to `mkdocs.yml` required.
    - Start every page with a single `# Page Title` H1 heading (used as the sidebar label).
@@ -45,7 +45,7 @@ mkdocs build --strict
 `docs/.nav.yml` sets `append_unmatched: true` once for the entire tree. Each section folder uses a tiny `.nav.yml` file to set its section display title and pin key pages at the top while automatically including any newly added `.md` files:
 
 ```yaml
-title: Literature (G2)
+title: Literature
 nav:
   - index.md
   - close-reading-mambafusion.md
@@ -58,4 +58,4 @@ nav:
 ## 4. Reference Pages
 
 - **[Sample Syntax Showcase](sample-syntax.md)** — Live examples of Admonitions, Content Tabs, Grid Cards, Mermaid diagrams, MathJax equations, and task lists.
-- **[Starter Templates](templates.md)** — Copy-paste Markdown templates for Paper Close Readings (G2) and Experiment Logs (G4).
+- **[Starter Templates](templates.md)** — Copy-paste Markdown templates for Paper Analyses and Experiment Logs.

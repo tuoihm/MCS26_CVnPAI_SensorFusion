@@ -19,14 +19,14 @@ Inspired by Project Mu's `doc_sample_test.md`, this page demonstrates the rich M
 === "MambaFusion"
 
     ```bash
-    # Example evaluation entry point (planned for G4)
+    # Example evaluation entry point
     python scripts/eval_mambafusion.py --split v1.0-val --rot-deg 1.0
     ```
 
 === "GraphBEV"
 
     ```bash
-    # Example evaluation entry point (planned for G4)
+    # Example evaluation entry point
     python scripts/eval_graphbev.py --split v1.0-val --rot-deg 1.0
     ```
 
@@ -56,8 +56,8 @@ $$
 ## Task Lists & Icons
 
 - [x] Configure Material for MkDocs & `mkdocs-awesome-nav` :material-check-circle:
-- [ ] Add G2 close-reading notes :material-book-open-variant:
-- [ ] Run G4 `nuScenes v1.0-val` evaluation sweeps :material-radar:
+- [ ] Add paper analysis notes :material-book-open-variant:
+- [ ] Run `nuScenes v1.0-val` evaluation sweeps :material-radar:
 
 ---
 

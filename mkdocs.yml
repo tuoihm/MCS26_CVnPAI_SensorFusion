@@ -1,10 +1,10 @@
-site_name: "MCS26 CVnPAI — 3D Sensor Fusion"
-site_description: "Calibration-Resilient and Efficient Multi-Modal 3D Object Detection — Group Research Project (VGU, MCS 2026)"
+site_name: "3D Sensor Fusion — Multi-Modal Perception"
+site_description: "Calibration-Resilient and Efficient Multi-Modal 3D Object Detection: Benchmarking State-Space Global Fusion vs. Graph-Aligned BEV Fusion under Sensor Misalignment"
 site_url: "https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/"
 repo_name: "tuoihm/MCS26_CVnPAI_SensorFusion"
 repo_url: "https://github.com/tuoihm/MCS26_CVnPAI_SensorFusion"
 edit_uri: "edit/main/docs/"
-copyright: "Computer Vision & Perceptive AI · Master Computer Science, Vietnamese-German University (VGU)"
+copyright: "3D Sensor Fusion Research Project — Multi-Modal Autonomous Perception"
 
 theme:
   name: material
