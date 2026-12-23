@@ -39,3 +39,21 @@ Full technical roadmap and reproducibility checklist: [Project Roadmap](https://
 - [`src/`](src/) — Misalignment, corruption & profiling code
 - [`scripts/`](scripts/) — Setup & evaluation scripts
 - [`report/`](report/) — Summary PDF & presentation slides
+
+## Local Preview
+
+Start a local live-reload server to preview the documentation site:
+
+```bash
+python3 -m venv .venv-docs
+source .venv-docs/bin/activate   # Windows: .venv-docs\Scripts\activate
+pip install -r requirements-docs.txt
+mkdocs serve
+```
+
+Then open **http://127.0.0.1:8000** in your browser.  
+To validate all links and build output strictly (same check as CI):
+
+```bash
+mkdocs build --strict
+```
