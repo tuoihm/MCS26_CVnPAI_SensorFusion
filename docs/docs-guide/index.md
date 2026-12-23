@@ -7,17 +7,17 @@ This repository maintains its documentation in pure Markdown under `docs/`. Any 
 ## 1. How to Add or Edit a Page (3 Steps)
 
 1. **Choose the right folder under `docs/`:**
-   - `docs/overview/` — Research proposal, contributors, roadmap
-   - `docs/results/` — Technical Report (`index.md`)
-   - `docs/literature/` — Literature review & paper analyses
-   - `docs/experiments/` — Experimental design, datasets, run logs & results
-   - `docs/docs-guide/` — Authoring guide, syntax examples & templates
+    - `docs/overview/` — Research proposal, contributors, roadmap
+    - `docs/results/` — Technical Report (`index.md`)
+    - `docs/literature/` — Literature review & paper analyses
+    - `docs/experiments/` — Experimental design, datasets, run logs & results
+    - `docs/docs-guide/` — Authoring guide, syntax examples & templates
 2. **Create or edit a `.md` file:**
-   - Thanks to **`mkdocs-awesome-nav`** (`append_unmatched: true` set in `docs/.nav.yml`), **any new `.md` file automatically appears in the sidebar** — no edits to `mkdocs.yml` required.
-   - Start every page with a single `# Page Title` H1 heading (used as the sidebar label).
-   - Store any figures in `docs/assets/figures/` and reference them with relative paths (e.g., `![Diagram](../assets/figures/example.png)`).
+    - Thanks to **`mkdocs-awesome-nav`** (`append_unmatched: true` set in `docs/.nav.yml`), **any new `.md` file automatically appears in the sidebar** — no edits to `mkdocs.yml` required.
+    - Start every page with a single `# Page Title` H1 heading (used as the sidebar label).
+    - Store any figures in `docs/assets/figures/` and reference them with relative paths (e.g., `![Diagram](../assets/figures/example.png)`).
 3. **Preview locally & push to `main`:**
-   - Pushing to `main` triggers `.github/workflows/pages.yml`, which runs `mkdocs build --strict` and deploys automatically to GitHub Pages.
+    - Pushing to `main` triggers `.github/workflows/pages.yml`, which runs `mkdocs build --strict` and deploys automatically to GitHub Pages.
 
 ---
 

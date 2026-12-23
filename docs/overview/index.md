@@ -8,7 +8,7 @@ Core public information for this multi-modal 3D perception research project: res
 
     ---
 
-    Proposed topic, problem motivation, 4 core relevant papers, expected datasets & benchmarks, and AI disclosure.
+    Proposed topic, problem motivation, 4 core relevant papers, expected datasets & benchmarks, initial task division, and AI disclosure.
 
     [:octicons-arrow-right-24: Open Research Proposal](proposal.md)
 

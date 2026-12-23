@@ -54,23 +54,23 @@ Save as `docs/experiments/run-<experiment-slug>.md`:
 # Experiment Log — <Experiment Name>
 
 !!! info "Run Metadata"
-    - **Hardware:** <GPU Model, VRAM, CPU> · **Environment:** `<conda-env>`
-    - **Config:** `configs/<path>.yaml` · **Seed:** `<seed>` · **TTA:** Disabled
+    - **Hardware:** <GPU Model, VRAM, CPU> · **Environment:** `<env-name>`
+    - **Config:** `<config-path>` · **Seed:** `<seed>` · **Notes:** `<notes>`
 
 ## Command
 
 ```bash
-python scripts/<run_script>.py --config configs/<path>.yaml
+<reproducible-command>
 ```
 
 ## Quantitative Results
 
-| Setting | mAP | NDS | mATE | mAOE | mRR (%) | FPS (B=1) | Peak VRAM (GB) |
-|---|---|---|---|---|---|---|---|
-| Clean | — | — | — | — | 100.0 | — | — |
-| Perturbed | — | — | — | — | — | — | — |
+| Setting | `<Metric 1>` | `<Metric 2>` | `<Latency / Memory>` |
+|---|---|---|---|
+| Baseline | — | — | — |
+| Variant / Condition | — | — | — |
 
 ## Qualitative Notes & Failure Cases
 
-- Scene token `<token>`: ...
+- `<Sample ID>`: ...
 ````

@@ -54,7 +54,7 @@ Autonomous vehicles combine LiDAR geometry with multi-view camera semantics for 
 | Resource | Status | Link |
 |---|---|---|
 | **Technical Report** | 🟡 In Progress | [Open Technical Report](results/index.md) |
-| **Summary PDF** | ⚪ To be updated | `report/` |
+| **Summary PDF** | ⚪ To be updated | [report/](https://github.com/tuoihm/MCS26_CVnPAI_SensorFusion/tree/main/report) |
 | **Source Code Repository** | 🟡 Initialized | [github.com/tuoihm/MCS26_CVnPAI_SensorFusion](https://github.com/tuoihm/MCS26_CVnPAI_SensorFusion) |
 | **Presentation Video** | ⚪ To be updated | *To be updated* |
 
