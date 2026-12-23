@@ -1,71 +1,26 @@
 # Contributors & Roles
 
-This page lists the project contributors, primary engineering and research tracks, and collaboration conventions for `MCS26_CVnPAI_SensorFusion`.
+## 1. Team Members & First Division of Tasks
+
+Each team member owns **1 Close Reading paper (Core Reference — LiDAR + Camera)** and **1 Literature Review paper**, covering all 8 curated papers:
+
+| Contributor (PIC) | GitHub | Close Reading (1 Paper) | Literature Review (1 Paper) | Initial Division of Tasks |
+|---|---|---|---|---|
+| **Hoang Minh Tuoi** | [@tuoihm](https://github.com/tuoihm) | **MambaFusion** (ICCV 2025) | **RCBEVDet / ++** (CVPR 2024) | Project lead; repository & documentation infrastructure; `MambaFusion` close reading, reproduction, and efficiency profiling |
+| **Hoang Nguyen An Binh** | — | **GraphBEV** (ECCV 2024) | **L4DR** (AAAI 2025) | `GraphBEV` close reading (`BEVFusion` baseline reference), reproduction, and experimental design lead |
+| **Nguyen Van Dung** | — | **IS-Fusion** (CVPR 2024) | **CCF** (CVPR 2026) | `IS-Fusion` close reading; calibration-misalignment and sensor-corruption evaluation setup |
+| **Trinh Minh Khoi** | — | **CoreNet** (Info. Fusion 2025) | **FastBEVFusion** (ROBOT 2026) | LiDAR–Camera alignment & real-time BEV literature synthesis (`CoreNet`, `FastBEVFusion`), qualitative visualizations, and final report/presentation packaging |
 
 ---
 
-## 1. Contributors
+## 2. Collaboration Workflow
 
-| Contributor | GitHub | Primary Research & Engineering Track |
-|---|---|---|
-| **Hoang Minh Tuoi** | [@tuoihm](https://github.com/tuoihm) | Project Lead, Repository/Docs Infrastructure & **MambaFusion** Track |
-| **Hoang Nguyen An Binh** | *TBD* | **GraphBEV / BEVFusion** Track & Experimental Protocol Lead |
-| **Nguyen Van Dung** | *TBD* | **Robustness, Misalignment & Corruption Harness** Track |
-| **Trinh Minh Khoi** | *TBD* | **Literature Synthesis**, Qualitative Visualization & Final Publication Track |
+- Documentation is maintained as Markdown files under `docs/` (see [Docs Guide](../docs-guide/index.md)).
+- Changes are proposed via feature branches and reviewed before merging into `main`.
+- Detailed engineering workflows and reproduction guidelines: *To be updated.*
 
 ---
 
-## 2. Research Tracks
+## 3. Contributions Summary
 
-=== "MambaFusion & Profiling Track"
-
-    **Lead:** Hoang Minh Tuoi
-
-    - Repository architecture, Material for MkDocs CI/CD (`pages.yml`), and [Technical Report](../results/index.md) integration.
-    - Deep paper analysis of **MambaFusion** (Height-Fidelity LiDAR Encoding & Hybrid Mamba Block SSM formulation).
-    - `OpenPCDet` + Mamba/SSM environment setup, clean baseline reproduction on `nuScenes`, and unified latency/memory profiling (`FPS`, peak `VRAM`, `Params`).
-
-=== "GraphBEV & Experimental Design Track"
-
-    **Lead:** Hoang Nguyen An Binh
-
-    - Formalizing research questions, testable hypotheses, and fair evaluation controls (shared splits, TTA disabled, fixed perturbation seeds).
-    - Deep paper analysis of **GraphBEV** (`LocalAlign` KD-Tree $k$-NN depth graph & `GlobalAlign` learnable BEV offset) vs. **BEVFusion**.
-    - Isolated `BEVFusion`/`GraphBEV` environment setup, baseline reproduction, and localization/orientation error analysis (`mATE`, `mAOE`).
-
-=== "Robustness & Probing Harness Track"
-
-    **Lead:** Nguyen Van Dung
-
-    - Deep paper analysis of **IS-Fusion**, **MultiCorrupt**, and **Robo3D / nuScenes-C**.
-    - Building the unified, model-agnostic **extrinsic misalignment injector** (rotation $0.5^\circ\text{–}3.0^\circ$, translation $0.1\text{–}0.5\,\text{m}$) and **camera corruption / blackout suite** in `src/`.
-    - Computing standardized resilience metrics (`mRR`, $\Delta\text{mAP}$, $\Delta\text{NDS}$, per-class & distance-stratified breakdown).
-
-=== "Literature Synthesis & Visualization Track"
-
-    **Lead:** Trinh Minh Khoi
-
-    - Comparative multi-modal 3D fusion literature synthesis across `FastBEVFusion`, `CoreNet`, `CCF`, `L4DR`, and `RCBEVDet`.
-    - BEV and multi-view camera 3D bounding-box visualization scripts and failure-case curation.
-    - Compiling the summary PDF report, presentation slides, and overview video.
-
----
-
-## 3. Collaboration Workflow
-
-- **Markdown-First Documentation:** Add or edit `.md` files directly under `docs/` — see the [Docs Authoring Guide](../docs-guide/index.md) for local preview and formatting guidelines.
-- **Branching & Pull Requests:** Use focused feature branches (e.g., `docs/lit-mambafusion`, `feat/misalignment-harness`) merged to `main` after peer review.
-- **Reproducible Experiments:** Commit exact configuration files (`configs/`), random seeds, and evaluation scripts (`scripts/`); keep large datasets and model weights out of Git via `.gitignore`.
-
----
-
-## 4. Contributions Summary *(Template)*
-
-*To be updated as each research stage completes:*
-
-| Contributor | Key Completed Contributions |
-|---|---|
-| **Hoang Minh Tuoi** | Repository & MkDocs CI/CD setup, Research Proposal framing, Technical Report structure |
-| **Hoang Nguyen An Binh** | Baseline selection, GraphBEV/BEVFusion scoping, experimental protocol draft |
-| **Nguyen Van Dung** | Extrinsic misalignment & sensor corruption benchmark scoping |
-| **Trinh Minh Khoi** | Multi-modal 3D sensor fusion literature portfolio & taxonomy setup |
+*To be updated.*

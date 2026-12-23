@@ -4,41 +4,41 @@
 
 **Calibration-Resilient and Efficient Multi-Modal 3D Object Detection: Benchmarking State-Space Global Fusion vs. Graph-Aligned BEV Fusion under Sensor Misalignment.**
 
-An open multi-modal 3D perception research project evaluating linear-complexity state-space fusion (`MambaFusion`) against graph-aligned BEV fusion (`GraphBEV`) and `BEVFusion`/`IS-Fusion` baselines on `nuScenes` under extrinsic calibration drift and sensor corruptions.
+An open multi-modal 3D perception research project proposing a comparative study of state-space global BEV fusion (`MambaFusion`) and graph-aligned BEV fusion (`GraphBEV`) alongside foundational LiDAR–Camera baselines on `nuScenes`.
 
 ## Status
 
 **Progress:** 🟨⬜⬜⬜⬜ *(Proposal Stage)*  
-*Legend: 🟢 Done · 🟡 In Progress · ⚪ Planned · 🔴 Blocked*
+*Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
 
 | Stage | Status |
 |---|---|
-| **Research Proposal & Scope** | 🟡 In Progress |
-| **Literature Survey & Paper Analysis** | ⚪ Planned |
-| **Experimental Design & Perturbation Suite** | ⚪ Planned |
-| **Reproduction & Benchmarking** | ⚪ Planned |
-| **Final Technical Report & Release** | ⚪ Planned |
+| **Research Proposal** | 🟡 In Progress |
+| **Literature Review & State-of-the-Art Analysis** | ⚪ To be updated |
+| **Research Questions & Experimental Design** | ⚪ To be updated |
+| **Implementation & Preliminary Results** | ⚪ To be updated |
+| **Final Report & Release** | ⚪ To be updated |
 
-Full technical roadmap and reproducibility checklist: [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/plan/).
+See [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/plan/) for full stage status.
 
 ## Navigation
 
 ### Documentation
-- [Home](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/) — Overview & research pipeline
-- [Technical Report](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/results/) — Full research report
-- [Research Proposal](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/proposal/) — Topic, problem & core references
-- [Contributors](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/team/) — Contributors & research tracks
-- [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/plan/) — Phases, stack & reproducibility
-- [Literature](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/literature/) — Survey matrix & paper analyses
-- [Experiments](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/experiments/) — Benchmarks, protocol & results
-- [Docs Guide](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/docs-guide/) — Markdown authoring & local preview (`mkdocs serve`)
+- [Home](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/) — Overview & resources
+- [Technical Report](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/results/) — Structured 10-section report
+- [Research Proposal](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/proposal/) — Topic, problem, core papers & expected datasets
+- [Contributors](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/team/) — Members & initial task division
+- [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/plan/) — Phases & repository structure
+- [Literature](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/literature/) — Literature review *(To be updated)*
+- [Experiments](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/experiments/) — Experiments & results *(To be updated)*
+- [Docs Guide](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/docs-guide/) — Markdown authoring & local preview
 
 ### Repository Folders
 - [`docs/`](docs/) — Pure Markdown documentation (`mkdocs-material`)
-- [`configs/`](configs/) — Model & perturbation configs
-- [`src/`](src/) — Misalignment, corruption & profiling code
-- [`scripts/`](scripts/) — Setup & evaluation scripts
-- [`report/`](report/) — Summary PDF & presentation slides
+- [`configs/`](configs/) — Model & experiment configs *(To be updated)*
+- [`src/`](src/) — Source code *(To be updated)*
+- [`scripts/`](scripts/) — Setup & evaluation scripts *(To be updated)*
+- [`report/`](report/) — Summary PDF & slides *(To be updated)*
 
 ## Local Preview
 

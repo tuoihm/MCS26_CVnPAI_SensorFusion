@@ -1,6 +1,6 @@
 # Project Overview
 
-Foundational public information about this multi-modal 3D perception research project: research scope, contributors, technical roadmap, and reproducibility plan.
+Core public information for this multi-modal 3D perception research project: research proposal, contributors & initial task division, and high-level roadmap.
 
 <div class="grid cards" markdown>
 
@@ -8,7 +8,7 @@ Foundational public information about this multi-modal 3D perception research pr
 
     ---
 
-    Problem formulation, autonomous driving significance, candidate research directions, 5 core verified papers, datasets, and hypotheses.
+    Proposed topic, problem motivation, 4 core relevant papers, expected datasets & benchmarks, and AI disclosure.
 
     [:octicons-arrow-right-24: Open Research Proposal](proposal.md)
 
@@ -16,7 +16,7 @@ Foundational public information about this multi-modal 3D perception research pr
 
     ---
 
-    Public project contributors, research tracks, engineering collaboration workflow, and contribution summary.
+    Project members, initial four-way division of tasks, and collaboration workflow.
 
     [:octicons-arrow-right-24: Open Contributors](team.md)
 
@@ -24,7 +24,7 @@ Foundational public information about this multi-modal 3D perception research pr
 
     ---
 
-    Research phases, repository architecture, technical stack, reproducibility checklist, and engineering risk mitigation.
+    High-level research stages and current repository structure.
 
     [:octicons-arrow-right-24: Open Roadmap](plan.md)
 

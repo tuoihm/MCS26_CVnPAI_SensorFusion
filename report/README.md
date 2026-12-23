@@ -1,6 +1,5 @@
-# Summary PDF & Presentation Slides (`report/`)
+# Report & Slides (`report/`)
 
-This directory holds publication artefacts generated from the project:
+Summary PDF report and presentation slides.
 
-- **Summary PDF Report** — Concise executive summary with links to the Technical Report, source code repository, and presentation video.
-- **Presentation Slides** — Slide deck summarizing methodology, benchmark results, and qualitative findings.
+*To be updated.*

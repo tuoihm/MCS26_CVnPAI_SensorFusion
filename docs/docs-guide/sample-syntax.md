@@ -10,24 +10,24 @@ This page demonstrates the rich Material for MkDocs Markdown extensions availabl
     Use `!!! info`, `!!! tip`, `!!! warning`, `!!! abstract`, or `!!! note` to highlight key context.
 
 ??? tip "Collapsible Section (Click to Expand)"
-    Use `???` (closed by default) or `???+` (open by default) to keep long derivations or setup logs tidy.
+    Use `???` (closed by default) or `???+` (open by default) to keep long derivations or setup notes tidy.
 
 ---
 
 ## Content Tabs
 
-=== "MambaFusion"
+=== "Linux / macOS"
 
     ```bash
-    # Example evaluation entry point
-    python scripts/eval_mambafusion.py --split v1.0-val --rot-deg 1.0
+    source .venv-docs/bin/activate
+    mkdocs serve
     ```
 
-=== "GraphBEV"
+=== "Windows"
 
-    ```bash
-    # Example evaluation entry point
-    python scripts/eval_graphbev.py --split v1.0-val --rot-deg 1.0
+    ```powershell
+    .venv-docs\Scripts\activate
+    mkdocs serve
     ```
 
 ---
@@ -36,28 +36,26 @@ This page demonstrates the rich Material for MkDocs Markdown extensions availabl
 
 ```mermaid
 flowchart LR
-    A["Raw LiDAR + 6 Cameras"] --> B["Extrinsic Perturbation (R, t)"]
-    B --> C["BEV Multi-Modal Fusion"]
-    C --> D["3D Bounding Boxes & Metrics"]
+    A["Input"] --> B["Processing"]
+    B --> C["Output"]
 ```
 
 ---
 
 ## LaTeX Math (MathJax 3)
 
-Inline math uses single dollars such as $T_{\text{lidar}\to\text{cam}} = [R \mid t]$ and $O(N)$ vs. $O(N^2)$. Display equations use double dollars:
+Inline math uses single dollars such as $y = Wx + b$. Display equations use double dollars:
 
 $$
-\text{mRR} = \frac{1}{|C|} \sum_{c \in C} \frac{\text{Metric}_{\text{corrupted}}(c)}{\text{Metric}_{\text{clean}}} \times 100\%
+\text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}
 $$
 
 ---
 
 ## Task Lists & Icons
 
-- [x] Configure Material for MkDocs & `mkdocs-awesome-nav` :material-check-circle:
-- [ ] Add paper analysis notes :material-book-open-variant:
-- [ ] Run `nuScenes v1.0-val` evaluation sweeps :material-radar:
+- [x] Example completed item :material-check-circle:
+- [ ] Example pending item :material-clock-outline:
 
 ---
 

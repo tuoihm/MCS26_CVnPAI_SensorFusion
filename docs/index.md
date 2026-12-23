@@ -3,9 +3,9 @@
 **Benchmarking State-Space Global Fusion vs. Graph-Aligned BEV Fusion under Sensor Misalignment**
 
 !!! info "Project Overview"
-    An open multi-modal 3D perception research project evaluating how modern LiDAR–Camera Bird's-Eye-View (BEV) fusion architectures behave under real-world extrinsic calibration drift, sensor corruptions, and strict inference latency budgets.
+    An open multi-modal 3D perception research project investigating LiDAR–Camera Bird's-Eye-View (BEV) sensor fusion for autonomous vehicles, focusing on calibration-drift resilience and inference efficiency.
 
-Autonomous vehicles rely on **LiDAR–Camera 3D sensor fusion** to pair metric 3D geometry with dense semantic context. In practical deployments, however, sensor rigs experience **extrinsic calibration drift** (caused by mechanical vibration, thermal expansion, and mounting tolerances) alongside tight embedded compute constraints. This project reproduces and benchmarks **State-Space Global BEV Fusion (`MambaFusion`, ICCV 2025 Highlight)** against **Graph-Aligned BEV Fusion (`GraphBEV`, ECCV 2024)** and foundational **`BEVFusion` / `IS-Fusion`** baselines on **nuScenes** under clean and perturbed conditions.
+Autonomous vehicles combine LiDAR geometry with multi-view camera semantics for 3D object detection. In real-world driving, sensor rigs inevitably suffer extrinsic calibration drift from vibration, thermal expansion, and mounting tolerances while operating under strict latency budgets. This project proposes a comparative study of **State-Space Global BEV Fusion (`MambaFusion`)** and **Graph-Aligned BEV Fusion (`GraphBEV`)** alongside foundational LiDAR–Camera baselines on **nuScenes**.
 
 ---
 
@@ -17,7 +17,7 @@ Autonomous vehicles rely on **LiDAR–Camera 3D sensor fusion** to pair metric 3
 
     ---
 
-    Problem statement, candidate research directions, 5 core references, planned datasets, probing benchmarks, and research hypotheses.
+    Proposed topic, problem motivation, 4 core references, expected datasets & benchmarks, initial task division, and AI disclosure.
 
     [:octicons-arrow-right-24: Read Proposal](overview/proposal.md)
 
@@ -25,7 +25,7 @@ Autonomous vehicles rely on **LiDAR–Camera 3D sensor fusion** to pair metric 3
 
     ---
 
-    Living 10-section research paper covering background, related work, experimental protocol, empirical results, analysis, and references.
+    Structured 10-section research report updated across project phases (currently at Proposal stage).
 
     [:octicons-arrow-right-24: Open Technical Report](results/index.md)
 
@@ -33,7 +33,7 @@ Autonomous vehicles rely on **LiDAR–Camera 3D sensor fusion** to pair metric 3
 
     ---
 
-    Multi-modal 3D sensor fusion survey matrix, paper analysis notes, dataset specifications, perturbation suite, and benchmark tables.
+    Dedicated sections for upcoming literature review, experimental design, and benchmark results.
 
     [:octicons-arrow-right-24: Literature](literature/index.md) · [:octicons-arrow-right-24: Experiments](experiments/index.md)
 
@@ -41,7 +41,7 @@ Autonomous vehicles rely on **LiDAR–Camera 3D sensor fusion** to pair metric 3
 
     ---
 
-    Project contributors and research tracks, technical roadmap, reproducibility checklist, and Markdown authoring guide.
+    Team roster and initial task division, high-level roadmap, and Markdown authoring guide.
 
     [:octicons-arrow-right-24: Contributors](overview/team.md) · [:octicons-arrow-right-24: Roadmap](overview/plan.md) · [:octicons-arrow-right-24: Docs Guide](docs-guide/index.md)
 
@@ -49,60 +49,25 @@ Autonomous vehicles rely on **LiDAR–Camera 3D sensor fusion** to pair metric 3
 
 ---
 
-## Research Pipeline
-
-```mermaid
-flowchart LR
-    subgraph Inputs["Synchronized Inputs (nuScenes)"]
-        LiDAR["32-Beam LiDAR Point Cloud"]
-        Cam["6 Surround-View Cameras"]
-        Calib["Extrinsic Matrix T (R, t)"]
-    end
-
-    subgraph Probing["Controlled Probing Suite"]
-        Noise["Extrinsic Drift: Rot 0.5°–3.0° / Trans 0.1–0.5 m"]
-        Corrupt["MultiCorrupt / Robo3D: Camera Blackout & Fog"]
-    end
-
-    subgraph Models["Contrasting Fusion Paradigms"]
-        Mamba["MambaFusion (ICCV 2025) — Linear O(N) SSM Global BEV"]
-        Graph["GraphBEV (ECCV 2024) — LocalAlign + GlobalAlign BEV"]
-        Base["Baselines: BEVFusion (ICRA 2023) & IS-Fusion (CVPR 2024)"]
-    end
-
-    subgraph Eval["Unified Fair Evaluation (No TTA, Batch=1)"]
-        Metrics["Accuracy: mAP, NDS, mATE, mAOE | Robustness: mRR | Cost: FPS, VRAM, Params"]
-    end
-
-    LiDAR --> Models
-    Cam --> Corrupt --> Models
-    Calib --> Noise --> Models
-    Mamba --> Eval
-    Graph --> Eval
-    Base --> Eval
-```
-
----
-
 ## Project Resources
 
 | Resource | Status | Link |
 |---|---|---|
-| **Technical Report** | 🟡 Active | [Read Full Report](results/index.md) |
-| **Summary PDF** | ⚪ Coming Soon | `report/` |
-| **Source Code Repository** | 🟡 Active | [github.com/tuoihm/MCS26_CVnPAI_SensorFusion](https://github.com/tuoihm/MCS26_CVnPAI_SensorFusion) |
-| **Presentation Video** | ⚪ Coming Soon | *To be published* |
+| **Technical Report** | 🟡 In Progress | [Open Technical Report](results/index.md) |
+| **Summary PDF** | ⚪ To be updated | `report/` |
+| **Source Code Repository** | 🟡 Initialized | [github.com/tuoihm/MCS26_CVnPAI_SensorFusion](https://github.com/tuoihm/MCS26_CVnPAI_SensorFusion) |
+| **Presentation Video** | ⚪ To be updated | *To be updated* |
 
 ---
 
 ## Research Progress
 
-**Progress:** 🟨⬜⬜⬜⬜ *(Proposal Stage)* · *Legend: 🟢 Done · 🟡 In Progress · ⚪ Planned · 🔴 Blocked*
+**Progress:** 🟨⬜⬜⬜⬜ *(Proposal Stage)* · *Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
 
 | Stage | Status |
 |---|---|
-| **Research Proposal & Scope** | 🟡 In Progress |
-| **Literature Survey & Paper Analysis** | ⚪ Planned |
-| **Experimental Design & Perturbation Suite** | ⚪ Planned |
-| **Reproduction & Benchmarking** | ⚪ Planned |
-| **Final Technical Report & Release** | ⚪ Planned |
+| **Research Proposal** | 🟡 In Progress |
+| **Literature Review & State-of-the-Art Analysis** | ⚪ To be updated |
+| **Research Questions & Experimental Design** | ⚪ To be updated |
+| **Implementation & Preliminary Results** | ⚪ To be updated |
+| **Final Report & Release** | ⚪ To be updated |

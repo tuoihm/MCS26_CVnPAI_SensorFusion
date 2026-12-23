@@ -7,15 +7,15 @@ This repository maintains its documentation in pure Markdown under `docs/`. Any 
 ## 1. How to Add or Edit a Page (3 Steps)
 
 1. **Choose the right folder under `docs/`:**
-   - `docs/overview/` — Research proposal, contributors, technical roadmap
-   - `docs/results/` — Canonical Technical Report (`index.md`)
-   - `docs/literature/` — Paper survey matrix & deep paper analyses
-   - `docs/experiments/` — Experimental protocol, datasets, run logs & failure cases
+   - `docs/overview/` — Research proposal, contributors, roadmap
+   - `docs/results/` — Technical Report (`index.md`)
+   - `docs/literature/` — Literature review & paper analyses
+   - `docs/experiments/` — Experimental design, datasets, run logs & results
    - `docs/docs-guide/` — Authoring guide, syntax examples & templates
 2. **Create or edit a `.md` file:**
    - Thanks to **`mkdocs-awesome-nav`** (`append_unmatched: true` set in `docs/.nav.yml`), **any new `.md` file automatically appears in the sidebar** — no edits to `mkdocs.yml` required.
    - Start every page with a single `# Page Title` H1 heading (used as the sidebar label).
-   - Store any figures in `docs/assets/figures/` and reference them with relative paths (e.g., `![BEV Failure Case](../assets/figures/bev-case-01.png)`).
+   - Store any figures in `docs/assets/figures/` and reference them with relative paths (e.g., `![Diagram](../assets/figures/example.png)`).
 3. **Preview locally & push to `main`:**
    - Pushing to `main` triggers `.github/workflows/pages.yml`, which runs `mkdocs build --strict` and deploys automatically to GitHub Pages.
 
@@ -45,12 +45,12 @@ mkdocs build --strict
 `docs/.nav.yml` sets `append_unmatched: true` once for the entire tree. Each section folder uses a tiny `.nav.yml` file to set its section display title and pin key pages at the top while automatically including any newly added `.md` files:
 
 ```yaml
-title: Literature
+title: Overview
 nav:
   - index.md
-  - close-reading-mambafusion.md
-  - close-reading-graphbev.md
-  - close-reading-isfusion.md
+  - proposal.md
+  - team.md
+  - plan.md
 ```
 
 ---
