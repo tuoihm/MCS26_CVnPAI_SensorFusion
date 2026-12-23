@@ -3,7 +3,7 @@ site_description: "Calibration-Resilient and Efficient Multi-Modal 3D Object Det
 site_url: "https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/"
 repo_name: "tuoihm/MCS26_CVnPAI_SensorFusion"
 repo_url: "https://github.com/tuoihm/MCS26_CVnPAI_SensorFusion"
-edit_uri: "edit/main/docs/"
+edit_uri: ""
 copyright: "3D Sensor Fusion Research Project — Multi-Modal Autonomous Perception"
 
 theme:
@@ -41,7 +41,6 @@ theme:
     - content.code.copy
     - content.code.annotate
     - content.tabs.link
-    - content.action.edit
 
 plugins:
   - search
