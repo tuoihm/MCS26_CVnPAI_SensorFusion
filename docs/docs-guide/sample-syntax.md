@@ -1,6 +1,6 @@
 # Sample Syntax Showcase
 
-Inspired by Project Mu's `doc_sample_test.md`, this page demonstrates the rich Material for MkDocs Markdown extensions available in every `.md` file under `docs/`.
+This page demonstrates the rich Material for MkDocs Markdown extensions available in every `.md` file under `docs/`.
 
 ---
 

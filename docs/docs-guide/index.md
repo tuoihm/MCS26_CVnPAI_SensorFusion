@@ -1,6 +1,6 @@
 # Documentation Authoring Guide
 
-Inspired by **Project Mu**, this repository keeps documentation **100% Markdown-first** inside `docs/` — with zero HTML, CSS, or JavaScript files to maintain. Any contributor can add or update pages simply by writing standard `.md` files.
+This repository maintains its documentation in pure Markdown under `docs/`. Any contributor can add or update pages simply by writing standard `.md` files.
 
 ---
 
