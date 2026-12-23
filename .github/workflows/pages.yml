@@ -15,12 +15,24 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+env:
+  NO_MKDOCS_2_WARNING: "1"
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Verify GitHub Pages source mode
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BUILD_TYPE=$(gh api "repos/${{ github.repository }}/pages" --jq '.build_type' 2>/dev/null || echo "unknown")
+          echo "Detected GitHub Pages build_type: ${BUILD_TYPE}"
+          if [ "${BUILD_TYPE}" != "workflow" ]; then
+            echo "::warning::GitHub Pages build_type is '${BUILD_TYPE}' instead of 'workflow'. Legacy branch builds will race with this workflow and cause intermittent 404s. Go to Settings -> Pages -> Source and select 'GitHub Actions'."
+          fi
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -48,3 +60,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify live routes (HTTP 200)
+        run: |
+          BASE="${{ steps.deployment.outputs.page_url }}"
+          BASE="${BASE%/}"
+          for route in "/" "/results/" "/overview/proposal/" "/overview/team/" "/overview/plan/" "/literature/" "/experiments/" "/docs-guide/"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "${BASE}${route}")
+            echo "${code}  ${BASE}${route}"
+            if [ "${code}" != "200" ]; then
+              echo "::error::Route ${BASE}${route} returned HTTP ${code}"
+              exit 1
+            fi
+          done
