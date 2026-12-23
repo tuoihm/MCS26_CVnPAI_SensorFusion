@@ -1,0 +1,44 @@
+# Python / PyTorch
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+.venv-docs/
+venv/
+env/
+
+# Datasets, checkpoints, and large experiment outputs
+data/
+datasets/
+checkpoints/
+weights/
+pretrained/
+work_dirs/
+outputs/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.bin
+*.pcd
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+
+# Jupyter & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# MkDocs build output
+site/
