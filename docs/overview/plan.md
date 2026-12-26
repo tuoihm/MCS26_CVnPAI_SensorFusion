@@ -1,7 +1,7 @@
 # Project Roadmap
 
 !!! info "Current Stage"
-    **Progress:** 🟨⬜⬜⬜⬜ *(Proposal Stage)* · *Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
+    **Progress:** 🟨🟨⬜⬜⬜ *(Proposal + Literature Review & SOTA Analysis)* · *Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
 
 ```mermaid
 flowchart LR
@@ -18,7 +18,7 @@ flowchart LR
 | Phase | High-Level Scope | Status |
 |---|---|---|
 | **1. Research Proposal** | Team roster, proposed topic, problem & motivation, 4 core relevant papers, expected datasets & benchmarks, initial division of tasks. | 🟡 In Progress |
-| **2. Literature Review & SOTA Analysis** | Survey of 8 papers (4 Close Readings + 4 Literature Reviews across 4 PICs), comparative analysis, and open research gaps. | ⚪ To be updated |
+| **2. Literature Review & SOTA Analysis** | Survey of 8 papers (4 Close Readings + 4 Literature Reviews across 4 PICs), comparative analysis, and open research gaps. | 🟡 In Progress |
 | **3. Research Questions & Experimental Design** | Formal research questions & hypotheses, baselines, fair evaluation protocol, and probing plan. | ⚪ To be updated |
 | **4. Implementation & Preliminary Results** | Runnable shared codebase, published baseline reproduction, comparative experiments, and initial analysis. | ⚪ To be updated |
 | **5. Final Report & Release** | Complete Technical Report, reproducible repository, summary PDF, slides, and presentation video. | ⚪ To be updated |
@@ -31,10 +31,10 @@ Each PIC is assigned **1 Close Reading paper** (all 4 strictly LiDAR + Camera on
 
 | PIC | Close Reading (Core Reference) | Literature Review Paper | Modality Coverage | Review Status |
 |---|---|---|---|---|
-| **Hoang Minh Tuoi** | **MambaFusion** (ICCV 2025) | **RCBEVDet / ++** (CVPR 2024) | LiDAR+Camera / Camera+Radar | ⚪ To be updated |
-| **Hoang Nguyen An Binh** | **GraphBEV** (ECCV 2024) | **L4DR** (AAAI 2025) | LiDAR+Camera / LiDAR+4D Radar | ⚪ To be updated |
-| **Nguyen Van Dung** | **IS-Fusion** (CVPR 2024) | **CCF** (CVPR 2026) | LiDAR+Camera / LiDAR+Camera | ⚪ To be updated |
-| **Trinh Minh Khoi** | **CoreNet** (Info. Fusion 2025) | **FastBEVFusion** (ROBOT 2026) | LiDAR+Camera / LiDAR+Camera | ⚪ To be updated |
+| **Hoang Minh Tuoi** | **MambaFusion** (ICCV 2025) | **RCBEVDet / ++** (CVPR 2024) | LiDAR+Camera / Camera+Radar | 🟡 In Progress |
+| **Hoang Nguyen An Binh** | **GraphBEV** (ECCV 2024) | **L4DR** (AAAI 2025) | LiDAR+Camera / LiDAR+4D Radar | 🟡 In Progress |
+| **Nguyen Van Dung** | **IS-Fusion** (CVPR 2024) | **CCF** (CVPR 2026) | LiDAR+Camera / LiDAR+Camera | 🟡 In Progress |
+| **Trinh Minh Khoi** | **CoreNet** (Info. Fusion 2025) | **FastBEVFusion** (ROBOT 2026) | LiDAR+Camera / LiDAR+Camera | 🟡 In Progress |
 
 ---
 

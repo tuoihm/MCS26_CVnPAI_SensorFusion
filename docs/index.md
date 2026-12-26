@@ -25,7 +25,7 @@ Autonomous vehicles combine LiDAR geometry with multi-view camera semantics for 
 
     ---
 
-    Structured 10-section research report updated across project phases (currently at Proposal stage).
+    Structured 10-section research report updated across project phases (Proposal & Literature Review in progress).
 
     [:octicons-arrow-right-24: Open Technical Report](results/index.md)
 
@@ -33,7 +33,7 @@ Autonomous vehicles combine LiDAR geometry with multi-view camera semantics for 
 
     ---
 
-    Dedicated sections for upcoming literature review, experimental design, and benchmark results.
+    Dedicated sections for ongoing literature review & SOTA analysis, upcoming experimental design, and benchmark results.
 
     [:octicons-arrow-right-24: Literature](literature/index.md) · [:octicons-arrow-right-24: Experiments](experiments/index.md)
 
@@ -62,12 +62,12 @@ Autonomous vehicles combine LiDAR geometry with multi-view camera semantics for 
 
 ## Research Progress
 
-**Progress:** 🟨⬜⬜⬜⬜ *(Proposal Stage)* · *Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
+**Progress:** 🟨🟨⬜⬜⬜ *(Proposal + Literature Review & SOTA Analysis)* · *Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
 
 | Stage | Status |
 |---|---|
 | **Research Proposal** | 🟡 In Progress |
-| **Literature Review & State-of-the-Art Analysis** | ⚪ To be updated |
+| **Literature Review & State-of-the-Art Analysis** | 🟡 In Progress |
 | **Research Questions & Experimental Design** | ⚪ To be updated |
 | **Implementation & Preliminary Results** | ⚪ To be updated |
 | **Final Report & Release** | ⚪ To be updated |

@@ -1,7 +1,7 @@
 # Technical Report
 
-!!! info "Current Stage — Proposal"
-    This report is updated progressively across project phases and currently contains our **Proposal** deliverables. Sections belonging to upcoming phases are marked *To be updated*.  
+!!! info "Current Stage — Proposal & Literature Review (SOTA Analysis)"
+    This report is updated progressively across project phases. **Research Proposal** and **Literature Review & SOTA Analysis** are currently *In Progress* (with Proposal deliverables populated and full literature close readings underway). Sections belonging to upcoming phases are marked *To be updated*.  
     Companion pages: [Research Proposal](../overview/proposal.md) · [Contributors & Roles](../overview/team.md) · [Project Roadmap](../overview/plan.md) · [Literature Review](../literature/index.md) · [Experiments](../experiments/index.md)
 
 ---
@@ -40,7 +40,7 @@ All 4 core references focus on **LiDAR + Camera 3D object detection on `nuScenes
 
 ### 3.2 Full Literature Survey, Close Readings, and Comparative Analysis
 
-*To be updated.*
+*In progress — see [Literature Review](../literature/index.md) for the 8-paper reading list and PIC assignments.*
 
 ---
 

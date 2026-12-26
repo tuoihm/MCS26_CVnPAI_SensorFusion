@@ -8,13 +8,13 @@ An open multi-modal 3D perception research project proposing a comparative study
 
 ## Status
 
-**Progress:** 🟨⬜⬜⬜⬜ *(Proposal Stage)*  
+**Progress:** 🟨🟨⬜⬜⬜ *(Proposal + Literature Review & SOTA Analysis)*  
 *Legend: 🟢 Done · 🟡 In Progress · ⚪ To be updated · 🔴 Blocked*
 
 | Stage | Status |
 |---|---|
 | **Research Proposal** | 🟡 In Progress |
-| **Literature Review & State-of-the-Art Analysis** | ⚪ To be updated |
+| **Literature Review & State-of-the-Art Analysis** | 🟡 In Progress |
 | **Research Questions & Experimental Design** | ⚪ To be updated |
 | **Implementation & Preliminary Results** | ⚪ To be updated |
 | **Final Report & Release** | ⚪ To be updated |
@@ -29,7 +29,7 @@ See [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overvie
 - [Research Proposal](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/proposal/) — Topic, problem, core papers & expected datasets
 - [Contributors](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/team/) — Members & initial task division
 - [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/plan/) — Phases & repository structure
-- [Literature](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/literature/) — Initial 8-paper reading list & assignments *(Close readings to be updated)*
+- [Literature](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/literature/) — Initial 8-paper reading list & assignments *(Close readings & SOTA analysis in progress)*
 - [Experiments](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/experiments/) — Experiments & results *(To be updated)*
 - [Docs Guide](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/docs-guide/) — Markdown authoring & local preview
 

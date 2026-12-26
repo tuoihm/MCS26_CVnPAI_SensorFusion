@@ -1,5 +1,8 @@
 # Literature Review
 
+!!! info "Phase 2 Status — 🟡 In Progress"
+    **Literature Review & SOTA Analysis** is currently underway across all 4 PICs (4 Close Readings + 4 Literature Reviews). Track per-member status on the [Project Roadmap](../overview/plan.md).
+
 ## Initial Reading List (8 Curated Papers, 2024–2026)
 
 Our 8 curated papers are divided evenly across 4 team members — each acting as **Person In Charge (PIC)** for **1 Close Reading paper** (all 4 focusing on LiDAR + Camera on `nuScenes`) and **1 Literature Review paper** providing real-time efficiency, cross-domain, and radar-modality context:
@@ -21,13 +24,13 @@ Our 8 curated papers are divided evenly across 4 team members — each acting as
 
 ## Close Readings
 
-*To be updated.*
+*In progress across all 4 PICs.*
 
 ---
 
 ## Comparative Analysis & Open Research Gaps
 
-*To be updated.*
+*In progress.*
 
 ---
 
