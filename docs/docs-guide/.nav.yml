@@ -1,5 +1,6 @@
 title: Docs Guide
 nav:
   - index.md
+  - git-workflow.md
   - sample-syntax.md
   - templates.md

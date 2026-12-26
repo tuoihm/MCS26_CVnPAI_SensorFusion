@@ -16,8 +16,8 @@ Each team member acts as **Person In Charge (PIC)** for **1 Close Reading paper 
 ## 2. Collaboration Workflow
 
 - Documentation is maintained as Markdown files under `docs/` (see [Docs Guide](../docs-guide/index.md)).
-- Planned workflow: code and documentation updates will be proposed via feature branches and peer-reviewed before merging into `main`.
-- Detailed engineering workflows and reproduction guidelines: *To be updated.*
+- All code, experiment, and documentation updates follow **GitHub Flow**, **Conventional Commits**, and peer-reviewed Pull Requests (≥ 1 approval + passing `mkdocs build --strict`, merged via **Squash and merge**) — see the full rules in [Git, Branching & Review Workflow](../docs-guide/git-workflow.md).
+- Experiment reproduction and shared codebase environment guidelines: *To be updated.*
 
 ---
 

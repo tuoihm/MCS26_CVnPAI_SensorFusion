@@ -11,13 +11,14 @@ This repository maintains its documentation in pure Markdown under `docs/`. Any 
     - `docs/results/` — Technical Report (`index.md`)
     - `docs/literature/` — Literature review & paper analyses
     - `docs/experiments/` — Experimental design, datasets, run logs & results
-    - `docs/docs-guide/` — Authoring guide, syntax examples & templates
+    - `docs/docs-guide/` — Authoring guide, Git & review workflow, syntax examples & templates
 2. **Create or edit a `.md` file:**
     - Thanks to **`mkdocs-awesome-nav`** (`append_unmatched: true` set in `docs/.nav.yml`), **any new `.md` file automatically appears in the sidebar** — no edits to `mkdocs.yml` required.
     - Start every page with a single `# Page Title` H1 heading (used as the sidebar label).
     - Store any figures in `docs/assets/figures/` and reference them with relative paths (e.g., `![Diagram](../assets/figures/example.png)`).
-3. **Preview locally & push to `main`:**
-    - Pushing to `main` triggers `.github/workflows/pages.yml`, which runs `mkdocs build --strict` and deploys automatically to GitHub Pages.
+3. **Preview locally & open a Pull Request:**
+    - Work on a dedicated branch (e.g., `docs/<topic>`), validate locally with `mkdocs build --strict`, and open a Pull Request into `main` for peer review (see [Git, Branching & Review Workflow](git-workflow.md)).
+    - Once approved and merged into `main`, `.github/workflows/pages.yml` automatically builds and deploys the updated site to GitHub Pages.
 
 ---
 
@@ -57,5 +58,6 @@ nav:
 
 ## 4. Reference Pages
 
+- **[Git, Branching & Review Workflow](git-workflow.md)** — Branching model (GitHub Flow), Conventional Commits, PR review rules, and team coordination guide.
 - **[Sample Syntax Showcase](sample-syntax.md)** — Live examples of Admonitions, Content Tabs, Grid Cards, Mermaid diagrams, MathJax equations, and task lists.
 - **[Starter Templates](templates.md)** — Copy-paste Markdown templates for Paper Analyses and Experiment Logs.

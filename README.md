@@ -31,7 +31,7 @@ See [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overvie
 - [Project Roadmap](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/overview/plan/) — Phases & repository structure
 - [Literature](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/literature/) — Initial 8-paper reading list & assignments *(Close readings & SOTA analysis in progress)*
 - [Experiments](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/experiments/) — Experiments & results *(To be updated)*
-- [Docs Guide](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/docs-guide/) — Markdown authoring & local preview
+- [Docs Guide](https://tuoihm.github.io/MCS26_CVnPAI_SensorFusion/docs-guide/) — Markdown authoring, Git/review workflow & local preview
 
 ### Repository Folders
 - [`docs/`](docs/) — Pure Markdown documentation (`mkdocs-material`)
